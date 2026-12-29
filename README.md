@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://12040103.github.io/qiuzhen-deck/"><img src="https://img.shields.io/badge/🚀%20求真工作舱-QiuZhen--Deck%20MIT开源-ea580c?style=for-the-badge" alt="QiuZhenDeck"></a>
   <a href="https://12040103.github.io/qiuzhen-books-preview/"><img src="https://img.shields.io/badge/📖%20在线试读-《求真六部曲》6本全齐-047857?style=for-the-badge" alt="Books"></a>
   <a href="https://github.com/12040103/qiuzhen-skills"><img src="https://img.shields.io/badge/🧰%20生产级技能-Qiuzhen%20Skills-1d4ed8?style=for-the-badge" alt="Skills"></a>
   <a href="https://github.com/12040103/literature-truth-kit"><img src="https://img.shields.io/badge/🔬%20科研防胡编-OpenAlex%200元检索-6d28d9?style=for-the-badge" alt="Lit"></a>
@@ -17,10 +18,11 @@
 
 ---
 
-### 🏆 4 大精选旗舰开源项目（精兵路线 · 持续打磨）
+### 🏆 5 大精选旗舰开源项目（精兵路线 · 持续打磨）
 
 | 项目 | 定位 | 核心亮点 | 直达入口 |
 |---|---|---|---|
+| **🚀 [`qiuzhen-deck`](https://github.com/12040103/qiuzhen-deck)** | 轻量白盒 AI 工作舱 | MIT 协议零依赖：工作舱物理隔离 + 白盒记忆回滚 + 三层省钱路由（省80.8%）+ 防胡编门禁 | [**在线互动台 ↗**](https://12040103.github.io/qiuzhen-deck/) |
 | **📖 [`qiuzhen-books-preview`](https://github.com/12040103/qiuzhen-books-preview)** | 开源通俗实战书系 | 《求真六部曲》全 6 本（经济学 / Skill / FDE / 一人公司等）免费试读 + 372 张原创 SVG 图 | [**在线网页直读 ↗**](https://12040103.github.io/qiuzhen-books-preview/) |
 | **🧰 [`qiuzhen-skills`](https://github.com/12040103/qiuzhen-skills)** | 生产级 Agent Skill 库 | 6 套即插即用技能 + 7 个零依赖 Python 脚本（DOE 排表 / 老师备课 / 会议派活 / 讲人话） | [**查看 6 套技能 ↗**](https://github.com/12040103/qiuzhen-skills) |
 | **🔬 [`literature-truth-kit`](https://github.com/12040103/literature-truth-kit)** | 科研文献真伪核验引擎 | 免 API Key 调 OpenAlex 拉真 DOI + PRISMA 计数链 + Zotero/EndNote 导出 | [**进入科研工具 ↗**](https://github.com/12040103/literature-truth-kit) |
